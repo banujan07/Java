@@ -5,8 +5,9 @@ class Student1 {
 		System.out.print("xxxxxxxxxx\n");
 		System.out.print ("Student ID: Banujan\n");
 		System.out.print ("Grade Name: HND\n");
-		System.out.print("xxxxxxxxxx\n");
+		System.out.print("###########\n");
 
 	}
+
 
 }
